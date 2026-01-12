@@ -31,11 +31,6 @@
 	<meta name="twitter:image" content={DATA.img} />
 	<meta name="twitter:description" content={DATA.description} />
 
-	<meta
-		name="google-site-verification"
-		content="your-google-verification-code"
-	/>
-	<meta name="yandex-verification" content="your-yandex-verification-code" />
 </svelte:head>
 <main class="flex min-h-[100dvh] flex-col space-y-10">
 	<section id="hero">
@@ -69,7 +64,7 @@
 	</section>
 
 	<section id="projects">
-		<div class="w-full space-y-12 py-12">
+		<div class="w-full space-y-12 py-6">
 			<BlurFade delay={BLUR_FADE_DELAY}>
 				<div
 					class="flex flex-col items-center justify-center space-y-4 text-center"
@@ -88,7 +83,7 @@
 						<p
 							class="text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed"
 						>
-							I&apos;ve worked on a variety of projects, from
+							I&apos;ve worked on a variety of side projects, from
 							websites to distributed protocols, to accessibility
 							tools. Here are a few of my favorites! 🚀
 						</p>

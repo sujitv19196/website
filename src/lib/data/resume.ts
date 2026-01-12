@@ -22,7 +22,7 @@ import CBSDemo from '$lib/imgs/cbs.svg';
 import UWB from '$lib/imgs/UWB.png';
 
 // Your resume data
-export let DATA = {
+export const DATA = {
     name: 'Sujit Varadhan',
     initials: 'SV',
     url: 'https://github.com/sujitv19196',
@@ -30,31 +30,24 @@ export let DATA = {
     location: 'New York, NY',
     locationLink: 'https://www.google.com/maps/place/new+york+ny',
     description:
-        'Software Engineer with a passion for AI full-stack apps, accessibility and assistive technology, and P2P distributed systems',
+        'Full-Stack Software Engineer with a passion for web accessibility, assistive technologies, and P2P distributed systems',
     summary:
-        `With experience across full-stack development, distributed systems, and AI, I focus on building scalable, intelligent applications. 
-        At Hanover Park, I engineered real-time AI pipelines and financial automation systems processing billions in assets, and shipped production-ready features used by over 1,500 investors. 
-        Previously at Instalily.ai, I built a full-stack AI marketing analysis platform and led development of a Python framework for agentic workflows, accelerating AI deployment by 10×. 
-        Earlier, I enhanced accessibility in a lecture platform used by 10,000 students and improved recommendation systems serving 40 million Pandora listeners. 
-        Proficient in TypeScript, Python, Java, Go, React, and cloud infrastructure, I’m passionate about applying AI and distributed systems to solve real-world problems at scale.`,
+        "Experience building AI pipelines and full-stack E2E features at Hanover Park, agentic AI workflows at Instalily, web accessibility tools at ClassTranscribe, and recommendation systems at Pandora.",
     avatarUrl: 'https://media.licdn.com/dms/image/v2/C5603AQGQSfvU7J4_OQ/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1653598484052?e=1735171200&v=beta&t=rK4Rpj6N8BzqP4_3kXI8HzxZQ-BUg2UFO95RxXEMRWw',
     skills: [
         'Typescript',
+        'React',
         'Python',
         'Java',
         'Go',
+        'Swift',
         'Javascript',
         'SQL (PostgreSQL)',
         'Flask',
         'FastAPI',
         'Spring Boot',
         'REST',
-        'JUnit',
-        'Pytest',
-        'React',
-        'Next.js',
         'Svelte',
-        'SvelteKit',
         'Node.js',
         'Tailwind',
         'AWS',
@@ -63,9 +56,7 @@ export let DATA = {
         'CI/CD (GitHub Actions, Jenkins)',
         'Vercel',
         'LLMs / AI Agents',
-        'Vector DBs',
-        'Redis',
-        'Neo4j'
+        'RAG',
     ],
     navbar: [
         { href: '/', icon: HomeIcon, label: 'Home' },
@@ -142,7 +133,7 @@ export let DATA = {
             href: 'https://instalily.ai',
             badges: [],
             location: 'New York, NY',
-            title: 'AI/Software Engineer',
+            title: 'Software Engineer',
             logoUrl: InstalilyLogo,
             start: 'May 2024',
             end: 'December 2024',
@@ -154,7 +145,7 @@ export let DATA = {
             badges: [],
             href: 'https://classtranscribe.illinois.edu/',
             location: 'Urbana, IL',
-            title: 'Software Engineer and Product Manager',
+            title: 'Research Assistant',
             logoUrl: ClassTranscribeLogo,
             start: 'September 2021',
             end: 'May 2024',
@@ -264,22 +255,10 @@ export let DATA = {
             ],
             links: [
                 {
-                    type: 'Paper',
-                    href: 'https://chatcollect.com',
-                    // icon: <Icons.globe className="size-3" />,
-                    icon: Paperclip
-                },
-                {
                     type: 'Source',
                     href: 'https://github.com/sujitv19196/ridehost',
                     icon: Github
-
                 },
-                // {
-                //     type: 'Learn More',
-                //     href: '/projects/stride',
-                //     icon: Forward
-                // }
             ],
             image: StrideFig,
         },
@@ -344,36 +323,36 @@ export let DATA = {
             ],
             image: CTDEMO,
         },
-        {
-            title: 'Competitor Social Media Analysis Dashboard (Instalily)',
-            href: '/projects/social-media-analysis',
-            dates: 'April 2023 - March 2024',
-            active: true,
-            description:
-                'Launched full-stack AI ad analysis tool used daily by 25+ marketing teams. Managed full project lifecycle from concept to delivery and provided troubleshooting/support.',
-            technologies: [
-                'Python',
-                'Selenium',
-                'React',
-                'Javascript',
-                'TailwindCSS',
-                'Shadcn',
-                'FastAPI',
-                'Docker',
-                'GCP Cloud Run',
-                'GCP Firestore',
-                'GCP App Engine',
-                'GCP Cloud Functions'
-            ],
-            links: [
-                // {
-                //     type: 'Learn More',
-                //     href: '/projects/social-media-analysis',
-                //     icon: Forward
-                // }
-            ],
-            image: CBSDemo,
-        },
+        // {
+        //     title: 'Competitor Social Media Analysis Dashboard (Instalily)',
+        //     href: '/projects/social-media-analysis',
+        //     dates: 'April 2023 - March 2024',
+        //     active: true,
+        //     description:
+        //         'Launched full-stack AI ad analysis tool used daily by 25+ marketing teams. Managed full project lifecycle from concept to delivery and provided troubleshooting/support.',
+        //     technologies: [
+        //         'Python',
+        //         'Selenium',
+        //         'React',
+        //         'Javascript',
+        //         'TailwindCSS',
+        //         'Shadcn',
+        //         'FastAPI',
+        //         'Docker',
+        //         'GCP Cloud Run',
+        //         'GCP Firestore',
+        //         'GCP App Engine',
+        //         'GCP Cloud Functions'
+        //     ],
+        //     links: [
+        //         // {
+        //         //     type: 'Learn More',
+        //         //     href: '/projects/social-media-analysis',
+        //         //     icon: Forward
+        //         // }
+        //     ],
+        //     image: CBSDemo,
+        // },
         {
             title: 'Ultra-Wideband Localization System for Real-Time Position Tracking',
             href: '/projects/uwb',
