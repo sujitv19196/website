@@ -6,9 +6,12 @@
 	import * as Avatar from "$lib/components/ui/avatar";
 	import Badge from "$lib/components/ui/badge/badge.svelte";
 	import { DATA } from "$lib/data/resume";
-    import { Divide } from "lucide-svelte";
+    import { Divide, ChevronDown, ChevronUp } from "lucide-svelte";
 	import { marked } from "marked";
+	import { slide } from 'svelte/transition';
+	import { quartOut } from 'svelte/easing';
 	let BLUR_FADE_DELAY = 0.04;
+	let showAllPublications = false;
 </script>
 
 <svelte:head>
@@ -139,6 +142,90 @@
 					/>
 				</BlurFade>
 			{/each}
+		</div>
+	</section>
+	<section id="publications">
+		<div class="flex min-h-0 flex-col gap-y-3">
+			<BlurFade delay={BLUR_FADE_DELAY}>
+				<h2 class="text-xl font-bold">Publications</h2>
+			</BlurFade>
+			{#each DATA.publications.slice(0, 3) as pub, id}
+				<BlurFade delay={BLUR_FADE_DELAY * 1.2 + id * 0.05}>
+					<div class="flex items-start justify-between rounded-lg bg-card text-card-foreground">
+						<div class="flex-1">
+							<h3 class="text-xs font-semibold leading-none sm:text-sm">{pub.title}</h3>
+							<p class="mt-1 text-xs text-muted-foreground sm:text-sm">{@html pub.authors}</p>
+							<p class="mt-1 text-xs text-muted-foreground sm:text-sm">
+								<span class="italic">{pub.venue}</span>
+								{#if pub.award}
+									<span class="ml-2 text-xs font-medium text-blue-600 dark:text-blue-400">🏆 {pub.award}</span>
+								{/if}
+							</p>
+						</div>
+						<div class="ml-4 flex gap-2">
+							{#each pub.links as link}
+								<a
+									href={link.href}
+									target="_blank"
+									rel="noopener noreferrer"
+									class="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground h-8 w-8"
+									title={link.type}
+								>
+									<svelte:component this={link.icon} class="h-4 w-4" />
+								</a>
+							{/each}
+						</div>
+					</div>
+				</BlurFade>
+			{/each}
+			<div class="overflow-hidden">
+				{#if showAllPublications}
+					<div 
+						transition:slide={{
+							duration: 400,
+							easing: quartOut
+						}}
+						class="flex flex-col gap-y-3 pt-3"
+					>
+						{#each DATA.publications.slice(3) as pub, id}
+							<div class="flex items-start justify-between rounded-lg bg-card text-card-foreground">
+								<div class="flex-1">
+									<h3 class="text-xs font-semibold leading-none sm:text-sm">{pub.title}</h3>
+									<p class="mt-1 text-xs text-muted-foreground sm:text-sm">{@html pub.authors}</p>
+									<p class="mt-1 text-xs text-muted-foreground sm:text-sm">
+										<span class="italic">{pub.venue}</span>
+										{#if pub.award}
+											<span class="ml-2 text-xs font-medium text-blue-600 dark:text-blue-400">🏆 {pub.award}</span>
+										{/if}
+									</p>
+								</div>
+								<div class="ml-4 flex gap-2">
+									{#each pub.links as link}
+										<a
+											href={link.href}
+											target="_blank"
+											rel="noopener noreferrer"
+											class="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground h-8 w-8"
+											title={link.type}
+										>
+											<svelte:component this={link.icon} class="h-4 w-4" />
+										</a>
+									{/each}
+								</div>
+							</div>
+						{/each}
+					</div>
+				{/if}
+			</div>
+			{#if DATA.publications.length > 3}
+				<button
+					on:click={() => showAllPublications = !showAllPublications}
+					class="flex items-center gap-2 text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
+				>
+					{showAllPublications ? 'Show less' : `Show ${DATA.publications.length - 3} more publications`}
+					<svelte:component this={showAllPublications ? ChevronUp : ChevronDown} class="h-4 w-4" />
+				</button>
+			{/if}
 		</div>
 	</section>
 	<section id="skills">

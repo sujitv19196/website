@@ -1,4 +1,4 @@
-import { CodeIcon, Github, Globe, HomeIcon, Forward, NotebookIcon, Paperclip, Youtube } from 'lucide-svelte';
+import { CodeIcon, Github, Globe, HomeIcon, Forward, NotebookIcon, Paperclip, Youtube, FileText } from 'lucide-svelte';
 // Navbar Icons
 import GithubSvg from '$lib/imgs/github.svg';
 import GithubDarkSvg from '$lib/imgs/github-dark.svg';
@@ -391,6 +391,102 @@ export const DATA = {
             title: 'UDL and Accessibility Resarch Group',
             href: 'https://publish.illinois.edu/udl-accessibility-group/',
         },
+    ],
+    publications: [
+        {
+            year: '2023',
+            title: 'Opportunities and Barriers to UDL-based Course Designs for Inclusive Learning in Undergraduate Engineering and other STEM courses',
+            authors: '<strong>Varadhan, S.</strong>, Ding, X., Zhao, D., Agarwal, A., Dalpiaz, D., Vogiatzis, C., Huang, Y., Angrave, L., Liu, H.',
+            venue: 'ASEE Conference 2023',
+            links: [
+                {
+                    type: 'PDF',
+                    href: 'https://uofi.box.com/s/n36my1cssg9zalckja3ypb8mn85qkr9l',
+                    icon: FileText
+                }
+            ]
+        },
+        {
+            year: '2023',
+            title: 'Evaluating the low-stakes assessment performance, student perceived accessibility, belongingness, and self-efficacy in connection to the use of digital notes in engineering and computing courses',
+            authors: 'Ding, X., Sun, K., Xiao, Z., <strong>Varadhan, S.</strong>, Li, J., Gersich, N., Agarwal, A., Gopannagari, M., Vogiatzis, C., Dalpiaz, D., Amos, J., Angrave, L., Liu, H.',
+            venue: 'ASEE Conference 2023',
+            links: [
+                {
+                    type: 'PDF',
+                    href: 'https://uofi.box.com/s/1ni3zgu25ml069ft93svhv13393sa67e',
+                    icon: FileText
+                }
+            ]
+        },
+        {
+            year: '2023',
+            title: 'The Inclusive Glossary: An Embedded, Interactive Approach to Accessible and Inclusive Learning',
+            authors: 'Jiaxi Li, <strong>Sujit Varadhan</strong>, Aarya Bhatia, Yijun Lin, Colin P. Lualdi, Rob Kooper, Lawrence Angrave',
+            venue: 'ASEE Conference 2023',
+            links: [
+                {
+                    type: 'PDF',
+                    href: 'https://uofi.box.com/s/9vz0ks755xzs87ou0skml3f0h9jcr09p',
+                    icon: FileText
+                }
+            ]
+        },
+        {
+            year: '2024',
+            title: 'Evaluation of LLMs and Other Machine Learning Methods in the Analysis of Qualitative Survey Responses for Accessible Engineering Education Research',
+            authors: 'Ding, X., Gopannagari, M., Sun, K., Tao, A., Zhao, D., <strong>Varadhan, S.</strong>, Hardy, B., Dalpiaz, D., Vogiatzis, C., Angrave, L., Liu, H.',
+            venue: 'ASEE Conference 2024',
+            links: [
+                {
+                    type: 'PDF',
+                    href: 'https://uofi.app.box.com/file/1590021582847?box_action=go_to_item&box_source=legacy-notify_existing_collab_file&s=hwdmt39u935mtppa0qzrgroysjwf5fte',
+                    icon: FileText
+                }
+            ]
+        },
+        {
+            year: '2024',
+            title: 'Accessibility Nuggets, Video Vignettes, and Other Instructor Development Approaches to Foster UDL Adoption and Inclusive Engineering Education',
+            authors: 'Zhao, D., Gopannagari, M., Ding, X., Tao, A., <strong>Varadhan, S.</strong>, Vogiatzis, C., Dalpiaz, D., Huang, Y., Amos, J., Dignan, R., Hardy, B., Angrave, L., Liu, H.',
+            venue: 'ASEE Conference 2024',
+            links: [
+                {
+                    type: 'PDF',
+                    href: 'https://uofi.app.box.com/file/1590012395653?s=khk9g83jwzomndaujgev7k5gozluyijg',
+                    icon: FileText
+                }
+            ]
+        },
+      
+       
+        {
+            year: '2022',
+            title: 'A Digital Book-Based Pedagogy to Improve Course Content Accessibility for Students with and without Disabilities in Engineering and other STEM courses (WIP)',
+            authors: 'Liu, H., Angrave, L., Amos, J., Dalpiaz, D., Vogiatzis, C., Xiao, Z.Y., <strong>Varadhan, S.</strong>, Louie J.',
+            venue: 'Proceedings of the ASEE Conference 2022',
+            award: 'Best DEI paper award in NEE session',
+            links: [
+                {
+                    type: 'PDF',
+                    href: 'https://uofi.box.com/s/lcv2rrx5lelnz0eg9yxf8pmkdek5al8q',
+                    icon: FileText
+                }
+            ]
+        },
+        {
+            year: '2022',
+            title: 'Understanding the needs of students with and without disabilities for inclusive UDL-based design of Engineering courses through learning management systems',
+            authors: 'Liu, H., Moparthi, D., Dalpiaz, D., Amos, J., Angrave, L., Vogiatzis, C., Reck, R., <strong>Varadhan, S.</strong>, Huang Y.',
+            venue: 'Proceedings of the ASEE Conference 2022',
+            links: [
+                {
+                    type: 'PDF',
+                    href: 'https://uofi.box.com/s/7zxqm1wrwd836xblji5lh0a4915jwiq3',
+                    icon: FileText
+                }
+            ]
+        }
     ]
   
 };
