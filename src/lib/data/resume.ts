@@ -9,6 +9,9 @@ import GmailDarkSvg from '$lib/imgs/gmail-dark.svg';
 import LinkedinSvg from '$lib/imgs/linkedin.svg';
 import LinkedinDarkSvg from '$lib/imgs/linkedin-dark.svg';
 
+import XSvg from '$lib/imgs/x.svg';
+import XDarkSvg from '$lib/imgs/x-dark.svg';
+
 import SujitHeadshot from '$lib/imgs/sujit-headshot.png';
 import InstalilyLogo from '$lib/imgs/instalily.jpeg';
 import HanoverParkLogo from '$lib/imgs/hanover-park.svg';
@@ -87,14 +90,13 @@ export const DATA = {
                 navbar: true,
                 dark_icon: LinkedinDarkSvg
             },
-            // X: {
-            //     name: 'X',
-            //     url: 'https://twitter.com/Sikandar_Bhide',
-            //     // // icon: Icons.x,
-            //     icon: TwitterSvg,
-            //     navbar: true,
-            //     dark_icon: TwitterDarkSvg
-            // },
+            X: {
+                name: 'X',
+                url: 'https://x.com/sujitv19196',
+                icon: XSvg,
+                navbar: true,
+                dark_icon: XDarkSvg
+            },
             // PeerList: {
             //     name: 'PeerList',
             //     url: 'https://peerlist.io/bhide',
