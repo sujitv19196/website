@@ -1,4 +1,4 @@
-import { CodeIcon, Github, Globe, HomeIcon, Forward, NotebookIcon, Paperclip, Youtube, FileText } from 'lucide-svelte';
+import { CodeIcon, Github, Globe, HomeIcon, Forward, NotebookIcon, Paperclip, Youtube, FileText, Download } from 'lucide-svelte';
 // Navbar Icons
 import GithubSvg from '$lib/imgs/github.svg';
 import GithubDarkSvg from '$lib/imgs/github-dark.svg';
@@ -20,6 +20,11 @@ import CaptionBeeDemo from '$lib/imgs/cbdemo.png';
 import CTDEMO from '$lib/imgs/ctdemo2.svg';
 import CBSDemo from '$lib/imgs/cbs.svg';
 import UWB from '$lib/imgs/UWB.png';
+import MagnifyMyMusic from '$lib/imgs/magnify-my-music.png';
+import Sujstack from '$lib/imgs/sujstack.png';
+import DstilleryLogo from '$lib/imgs/dstillery.png';
+import SubtitleMirror from '$lib/imgs/subtitle-mirror.jpg';
+import ReadAloud from '$lib/imgs/read-aloud.png';
 
 // Your resume data
 export const DATA = {
@@ -117,6 +122,18 @@ export const DATA = {
     },
     work: [
         {
+            company: 'Dstillery',
+            href: 'https://dstillery.com/',
+            badges: [],
+            location: 'New York, NY',
+            title: 'Software Engineer III',
+            logoUrl: DstilleryLogo,
+            start: 'April 2026',
+            end: 'Current',
+            description:
+                'Predictive AI audience targeting for programmatic advertising.'
+        },
+        {
             company: 'Hanover Park',
             href: 'https://www.hanoverpark.com/',
             badges: [],
@@ -124,7 +141,7 @@ export const DATA = {
             title: 'Founding Software Engineer',
             logoUrl: HanoverParkLogo,
             start: 'December 2024',
-            end: 'Current',
+            end: 'April 2026',
             description:
                 'Automating fund administration, portfolio management and LP experience for venture capital firms.'
         },
@@ -208,60 +225,177 @@ export const DATA = {
     ],
     projects: [
         {
-            title: 'CaptionBee',
-            href: '/projects/caption-bee',
-            dates: 'June 2023 - Present',
+            title: 'Magnify My Music',
+            href: 'https://magnifymymusic.com',
+            dates: 'April 2023 - Present',
             active: true,
-            description: 'Free AI web app that allows users to auto-generate and easily edit subtitles for videos.',
+            description:
+                'An iOS app for musicians with low vision, free on the App Store. On-device machine learning finds every row of music on a page, along with its repeats and jumps, then shows the rows one after another in a single line, magnified as large as you need. When you reach a repeat sign, the passage you repeat comes next. Pages are added with the camera, photos, or PDFs, and turn hands-free with a Bluetooth pedal.',
             technologies: [
+                'Swift',
+                'SwiftUI',
+                'UIKit',
+                'Core ML',
+                'Vision',
+                'PencilKit',
                 'Python',
-                'Svelte',
-                'Typescript',
-                'HTML',
-                'CSS',
-                'SQLite',
+                'PyTorch',
+                'RF-DETR',
             ],
             links: [
                 {
-                    type: 'Website Demo',
-                    href: 'https://anandramaka.github.io/CS-465-WebApp/',
+                    type: 'Website',
+                    href: 'https://magnifymymusic.com',
+                    icon: Globe
+                },
+                {
+                    type: 'App Store',
+                    href: 'https://apps.apple.com/app/id6841789148',
+                    icon: Download
+                },
+            ],
+            image: MagnifyMyMusic,
+        },
+        {
+            title: 'Subtitle Mirror',
+            href: 'https://github.com/sujitv19196/subtitle-mirror-enlarge',
+            dates: 'November 2026 - Present',
+            active: true,
+            description:
+                'An accessibility tool that mirrors the subtitles of whatever you are watching to your phone over Wi-Fi, in sync and in large, adjustable type, so the TV or laptop stays the same for everyone else. Desktop app for Mac and Windows, with mpv built in.',
+            technologies: [
+                'TypeScript',
+                'Rust',
+                'Tauri',
+                'Bun',
+                'mpv',
+            ],
+            links: [
+                {
+                    type: 'Source',
+                    href: 'https://github.com/sujitv19196/subtitle-mirror-enlarge',
+                    icon: Github
+                },
+                {
+                    type: 'Download',
+                    href: 'https://github.com/sujitv19196/subtitle-mirror-enlarge/releases/latest',
+                    icon: Download
+                },
+            ],
+            image: SubtitleMirror,
+        },
+        {
+            title: 'Read Aloud for Claude Code',
+            href: 'https://github.com/sujitv19196/claude-code-read-aloud-mod',
+            dates: 'November 2026 - Present',
+            active: true,
+            description:
+                'An accessibility mod for Claude Code that adds a screen reader you control. One hotkey reads the last reply, your selection, permission prompts, questions, or any row of the transcript aloud, in your macOS Spoken Content voice. For people who prefer to listen or have low vision.',
+            technologies: [
+                'TypeScript',
+                'Swift',
+                'macOS',
+            ],
+            links: [
+                {
+                    type: 'Source',
+                    href: 'https://github.com/sujitv19196/claude-code-read-aloud-mod',
+                    icon: Github
+                },
+            ],
+            image: ReadAloud,
+        },
+        {
+            title: 'sujstack',
+            href: 'https://github.com/sujitv19196/sujstack',
+            dates: 'September 2026 - Present',
+            active: true,
+            description:
+                'A versioned full-stack template with a provider-agnostic data layer, built on ports and adapters. Storage, logging, metrics, and jobs sit behind typed interfaces from [sujstack-kit](https://github.com/sujitv19196/sujstack-kit), each with a contract test suite, so providers swap without touching call sites. Ships with a background worker and Terraform for Vercel, Neon, and Render.',
+            technologies: [
+                'TypeScript',
+                'Bun',
+                'Next.js',
+                'React',
+                'tRPC',
+                'Drizzle',
+                'PostgreSQL',
+                'Terraform',
+            ],
+            links: [
+                {
+                    type: 'Website',
+                    href: 'https://sujstack.vercel.app',
                     icon: Globe
                 },
                 {
                     type: 'Source',
-                    href: 'https://github.com/sujitv19196/caption-bee-ui',
+                    href: 'https://github.com/sujitv19196/sujstack',
                     icon: Github
                 },
-                // {
-                //     'type': 'Learn More',
-                //     'href': '/projects/caption-bee',
-                //     'icon': Forward
-                // }
-            ],
-            image: CaptionBeeDemo,
-        },
-        {
-            title: 'Stride',
-            href: '/projects/stride',
-            dates: 'Jan 2024 - Feb 2024',
-            active: true,
-            description:
-                'A PoC for an open ride-sharing system that computes optimal matches between riders and drivers w/o a central server, eliminating the need for a middleman taking profit away from drivers.',
-            technologies: [
-                'Go',
-                'P2P',
-                'Distriuted Systems',
-                'Python',
-            ],
-            links: [
                 {
-                    type: 'Source',
-                    href: 'https://github.com/sujitv19196/ridehost',
+                    type: 'sujstack-kit',
+                    href: 'https://github.com/sujitv19196/sujstack-kit',
                     icon: Github
                 },
             ],
-            image: StrideFig,
+            image: Sujstack,
         },
+        // {
+        //     title: 'CaptionBee',
+        //     href: '/projects/caption-bee',
+        //     dates: 'June 2023 - Present',
+        //     active: true,
+        //     description: 'Free AI web app that allows users to auto-generate and easily edit subtitles for videos.',
+        //     technologies: [
+        //         'Python',
+        //         'Svelte',
+        //         'Typescript',
+        //         'HTML',
+        //         'CSS',
+        //         'SQLite',
+        //     ],
+        //     links: [
+        //         {
+        //             type: 'Website Demo',
+        //             href: 'https://anandramaka.github.io/CS-465-WebApp/',
+        //             icon: Globe
+        //         },
+        //         {
+        //             type: 'Source',
+        //             href: 'https://github.com/sujitv19196/caption-bee-ui',
+        //             icon: Github
+        //         },
+        //         // {
+        //         //     'type': 'Learn More',
+        //         //     'href': '/projects/caption-bee',
+        //         //     'icon': Forward
+        //         // }
+        //     ],
+        //     image: CaptionBeeDemo,
+        // },
+        // {
+        //     title: 'Stride',
+        //     href: '/projects/stride',
+        //     dates: 'Jan 2024 - Feb 2024',
+        //     active: true,
+        //     description:
+        //         'A PoC for an open ride-sharing system that computes optimal matches between riders and drivers w/o a central server, eliminating the need for a middleman taking profit away from drivers.',
+        //     technologies: [
+        //         'Go',
+        //         'P2P',
+        //         'Distriuted Systems',
+        //         'Python',
+        //     ],
+        //     links: [
+        //         {
+        //             type: 'Source',
+        //             href: 'https://github.com/sujitv19196/ridehost',
+        //             icon: Github
+        //         },
+        //     ],
+        //     image: StrideFig,
+        // },
         // {
         //     title: 'Enlarge My Music (WIP)',
         //     href: 'https://llm.report',
@@ -323,68 +457,68 @@ export const DATA = {
             ],
             image: CTDEMO,
         },
-        // {
-        //     title: 'Competitor Social Media Analysis Dashboard (Instalily)',
-        //     href: '/projects/social-media-analysis',
-        //     dates: 'April 2023 - March 2024',
-        //     active: true,
-        //     description:
-        //         'Launched full-stack AI ad analysis tool used daily by 25+ marketing teams. Managed full project lifecycle from concept to delivery and provided troubleshooting/support.',
-        //     technologies: [
-        //         'Python',
-        //         'Selenium',
-        //         'React',
-        //         'Javascript',
-        //         'TailwindCSS',
-        //         'Shadcn',
-        //         'FastAPI',
-        //         'Docker',
-        //         'GCP Cloud Run',
-        //         'GCP Firestore',
-        //         'GCP App Engine',
-        //         'GCP Cloud Functions'
-        //     ],
-        //     links: [
-        //         // {
-        //         //     type: 'Learn More',
-        //         //     href: '/projects/social-media-analysis',
-        //         //     icon: Forward
-        //         // }
-        //     ],
-        //     image: CBSDemo,
-        // },
         {
-            title: 'Ultra-Wideband Localization System for Real-Time Position Tracking',
-            href: '/projects/uwb',
-            technologies: [
-                'C',
-                'Ultra-Wideband',
-                'Python',
-                'MatPlotLib',
-            ],
-            active: true,
+            title: 'Competitor Social Media Analysis Dashboard (Instalily)',
+            href: '/projects/social-media-analysis',
             dates: 'April 2023 - March 2024',
+            active: true,
             description:
-                'Built a UWB sensor array to triangulate the position of an object with 0.5-meter accuracy in real time by utilizing a two-way ranging time of arrival approach.',
+                'Launched full-stack AI ad analysis tool used daily by 25+ marketing teams. Managed full project lifecycle from concept to delivery and provided troubleshooting/support.',
+            technologies: [
+                'Python',
+                'Selenium',
+                'React',
+                'Javascript',
+                'TailwindCSS',
+                'Shadcn',
+                'FastAPI',
+                'Docker',
+                'GCP Cloud Run',
+                'GCP Firestore',
+                'GCP App Engine',
+                'GCP Cloud Functions'
+            ],
             links: [
-                {
-                    type: 'Video',
-                    href: 'https://www.youtube.com/watch?v=Qu59CW5JuwM',
-                    icon: Youtube
-                },
-                {
-                    type: 'Source',
-                    href: 'https://github.com/sujitv19196/cs439-uwb-proj',
-                    icon: Github
-                },
                 // {
                 //     type: 'Learn More',
-                //     href: '/projects/uwb',
+                //     href: '/projects/social-media-analysis',
                 //     icon: Forward
                 // }
             ],
-            image: UWB,
-        }
+            image: CBSDemo,
+        },
+        // {
+        //     title: 'Ultra-Wideband Localization System for Real-Time Position Tracking',
+        //     href: '/projects/uwb',
+        //     technologies: [
+        //         'C',
+        //         'Ultra-Wideband',
+        //         'Python',
+        //         'MatPlotLib',
+        //     ],
+        //     active: true,
+        //     dates: 'April 2023 - March 2024',
+        //     description:
+        //         'Built a UWB sensor array to triangulate the position of an object with 0.5-meter accuracy in real time by utilizing a two-way ranging time of arrival approach.',
+        //     links: [
+        //         {
+        //             type: 'Video',
+        //             href: 'https://www.youtube.com/watch?v=Qu59CW5JuwM',
+        //             icon: Youtube
+        //         },
+        //         {
+        //             type: 'Source',
+        //             href: 'https://github.com/sujitv19196/cs439-uwb-proj',
+        //             icon: Github
+        //         },
+        //         // {
+        //         //     type: 'Learn More',
+        //         //     href: '/projects/uwb',
+        //         //     icon: Forward
+        //         // }
+        //     ],
+        //     image: UWB,
+        // }
     ],
     research: [
         {

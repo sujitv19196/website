@@ -28,7 +28,7 @@
 				loop
 				muted
 			></video>
-		{:else}
+		{:else if image}
 			<img class="h-full w-full overflow-hidden object-cover object-mid" src={image} alt={title} />
 		{/if}
 	<!-- </a> -->
