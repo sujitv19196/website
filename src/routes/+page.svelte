@@ -53,7 +53,7 @@
 			</div>
 		</div>
 	</section>
-	<section id="about">
+	<!-- <section id="about">
 		<BlurFade delay={BLUR_FADE_DELAY}>
 			<h2 class="text-2xl font-bold">About</h2>
 		</BlurFade>
@@ -64,7 +64,7 @@
 				{@html marked(DATA.summary)}
 			</div>
 		</BlurFade>
-	</section>
+	</section> -->
 
 	<section id="projects">
 		<div class="w-full space-y-12 py-6">

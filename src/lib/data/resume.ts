@@ -230,8 +230,10 @@ export const DATA = {
             dates: 'April 2023 - Present',
             active: true,
             description:
-                'An iOS app for musicians with low vision, free on the App Store. On-device machine learning finds every row of music on a page, along with its repeats and jumps, then shows the rows one after another in a single line, magnified as large as you need. When you reach a repeat sign, the passage you repeat comes next. Pages are added with the camera, photos, or PDFs, and turn hands-free with a Bluetooth pedal.',
+                'An iOS app for musicians with low vision, free on the App Store. Machine-learning models I trained on thousands of scores (RF-DETR object detection, run on the device with Core ML) find every row of music on a page, along with its repeats and jumps. The app then shows the rows one after another in a single line, magnified as large as you need, and when you reach a repeat sign, the passage you repeat comes next. Pages are added with the camera, photos, or PDFs, and turn hands-free with a Bluetooth pedal.',
             technologies: [
+                'Machine Learning',
+                'Computer Vision',
                 'Swift',
                 'SwiftUI',
                 'UIKit',
@@ -457,36 +459,36 @@ export const DATA = {
             ],
             image: CTDEMO,
         },
-        {
-            title: 'Competitor Social Media Analysis Dashboard (Instalily)',
-            href: '/projects/social-media-analysis',
-            dates: 'April 2023 - March 2024',
-            active: true,
-            description:
-                'Launched full-stack AI ad analysis tool used daily by 25+ marketing teams. Managed full project lifecycle from concept to delivery and provided troubleshooting/support.',
-            technologies: [
-                'Python',
-                'Selenium',
-                'React',
-                'Javascript',
-                'TailwindCSS',
-                'Shadcn',
-                'FastAPI',
-                'Docker',
-                'GCP Cloud Run',
-                'GCP Firestore',
-                'GCP App Engine',
-                'GCP Cloud Functions'
-            ],
-            links: [
-                // {
-                //     type: 'Learn More',
-                //     href: '/projects/social-media-analysis',
-                //     icon: Forward
-                // }
-            ],
-            image: CBSDemo,
-        },
+        // {
+        //     title: 'Competitor Social Media Analysis Dashboard (Instalily)',
+        //     href: '/projects/social-media-analysis',
+        //     dates: 'April 2023 - March 2024',
+        //     active: true,
+        //     description:
+        //         'Launched full-stack AI ad analysis tool used daily by 25+ marketing teams. Managed full project lifecycle from concept to delivery and provided troubleshooting/support.',
+        //     technologies: [
+        //         'Python',
+        //         'Selenium',
+        //         'React',
+        //         'Javascript',
+        //         'TailwindCSS',
+        //         'Shadcn',
+        //         'FastAPI',
+        //         'Docker',
+        //         'GCP Cloud Run',
+        //         'GCP Firestore',
+        //         'GCP App Engine',
+        //         'GCP Cloud Functions'
+        //     ],
+        //     links: [
+        //         // {
+        //         //     type: 'Learn More',
+        //         //     href: '/projects/social-media-analysis',
+        //         //     icon: Forward
+        //         // }
+        //     ],
+        //     image: CBSDemo,
+        // },
         // {
         //     title: 'Ultra-Wideband Localization System for Real-Time Position Tracking',
         //     href: '/projects/uwb',
